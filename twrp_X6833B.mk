@@ -4,23 +4,23 @@
 # SPDX-License-Identifier: Apache-2.0
 #
 
-# Inherit from Infinix-X6850 device
-$(call inherit-product, device/infinix/X6850/device.mk)
+# Inherit from Infinix-X6833B device
+$(call inherit-product, device/infinix/X6833B/device.mk)
 
 # Inherit some common TWRP stuff.
 $(call inherit-product, vendor/twrp/config/common.mk)
 
 # Include TWRP props.
-$(call inherit-product, device/infinix/X6850/twrp.mk)
+$(call inherit-product, device/infinix/X6833B/twrp.mk)
 
 # Include Fox props.
-$(call inherit-product, device/infinix/X6850/fox.mk)
+$(call inherit-product, device/infinix/X6833B/fox.mk)
 
 # Product Specifics
-PRODUCT_NAME := twrp_X6850
-PRODUCT_DEVICE := X6850
+PRODUCT_NAME := twrp_X6833B
+PRODUCT_DEVICE := X6833B
 PRODUCT_BRAND := Infinix
-PRODUCT_MODEL := Infinix X6850
+PRODUCT_MODEL := Infinix X6833B
 PRODUCT_MANUFACTURER := INFINIX
 
 PRODUCT_GMS_CLIENTID_BASE := android-transsion
